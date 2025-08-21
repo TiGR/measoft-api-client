@@ -61,10 +61,8 @@ trait Limitable
     {
         $limit = $xml->addChild('limit');
 
-        if ($limit) {
-            $limit->addChild('limitfrom', $this->offset);
-            $limit->addChild('limitcount', $this->limit);
-            $limit->addChild('countall', $this->countAll ? 'YES' : null);
-        }
+        $limit->addChild('limitfrom', $this->offset);
+        $limit->addChild('limitcount', $this->limit);
+        $limit->addChild('countall', $this->countAll ? 'YES' : null);
     }
 }
